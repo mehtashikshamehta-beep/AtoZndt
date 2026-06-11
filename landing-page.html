@@ -1,737 +1,707 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Join Our Exclusive Community — ₹49</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Join A to Z NDT Career Community</title>
+
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --ink:       #0D0D0D;
-      --paper:     #FAFAF7;
-      --accent:    #6C3EFF;
-      --accent2:   #00C897;
-      --soft:      #F0EEF9;
-      --muted:     #6B6B7B;
-      --border:    #E2E2E8;
-      --white:     #FFFFFF;
-      --radius:    14px;
-      --shadow:    0 4px 32px rgba(108,62,255,0.10);
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
     }
-
-    html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      min-height: 100vh;
+      background: #f5f7fa;
+      color: #1f2933;
+      line-height: 1.6;
     }
 
-    /* ── NAV ── */
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 5vw;
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      position: sticky; top: 0; z-index: 100;
+    a {
+      text-decoration: none;
     }
-    .logo {
-      font-family: 'Sora', sans-serif;
-      font-weight: 800;
-      font-size: 1.2rem;
-      color: var(--accent);
-      letter-spacing: -0.5px;
+
+    .container {
+      width: 90%;
+      max-width: 1180px;
+      margin: auto;
     }
-    .nav-badge {
-      background: var(--accent2);
+
+    .top-bar {
+      background: #0b2c4d;
       color: #fff;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 20px;
-      letter-spacing: 0.3px;
+      padding: 10px 0;
+      font-size: 14px;
     }
 
-    /* ── HERO ── */
-    .hero {
+    .top-bar .container {
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      padding: 64px 5vw 40px;
-      background: linear-gradient(160deg, #F0EEF9 0%, #FAFAF7 60%);
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
     }
 
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 6px 16px;
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 24px;
-      letter-spacing: 0.2px;
+    header {
+      background: #fff;
+      padding: 18px 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      position: sticky;
+      top: 0;
+      z-index: 99;
     }
-    .hero-eyebrow span { font-size: 1rem; }
 
-    h1 {
-      font-family: 'Sora', sans-serif;
-      font-size: clamp(2rem, 5vw, 3.2rem);
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 24px;
       font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -1px;
-      max-width: 700px;
-      margin-bottom: 18px;
+      color: #0b2c4d;
     }
-    h1 em {
-      font-style: normal;
-      color: var(--accent);
+
+    .logo span {
+      color: #f7941d;
+    }
+
+    .nav-btn {
+      background: #f7941d;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(11,44,77,0.88), rgba(11,44,77,0.92)),
+      url("https://atozndt.com/assets/images/slider/1.jpg");
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      padding: 90px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(247,148,29,0.15);
+      color: #ffc46b;
+      padding: 8px 14px;
+      border: 1px solid rgba(247,148,29,0.5);
+      border-radius: 30px;
+      font-size: 14px;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 680px;
+      margin-bottom: 28px;
+      color: #e5e7eb;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .primary-btn {
+      background: #f7941d;
+      color: #fff;
+      padding: 15px 26px;
+      border-radius: 6px;
+      font-weight: 800;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .secondary-btn {
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.5);
+      padding: 14px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    .hero-card {
+      background: #fff;
+      color: #1f2933;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    }
+
+    .hero-card h3 {
+      color: #0b2c4d;
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .price {
+      font-size: 42px;
+      color: #f7941d;
+      font-weight: 900;
+      margin: 12px 0;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      margin: 20px 0;
+    }
+
+    .hero-card li {
+      margin-bottom: 10px;
+      padding-left: 26px;
       position: relative;
     }
-    h1 em::after {
-      content: '';
+
+    .hero-card li::before {
+      content: "✓";
       position: absolute;
-      bottom: 2px; left: 0; right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
-      border-radius: 2px;
+      left: 0;
+      color: #16a34a;
+      font-weight: 900;
     }
 
-    .hero-sub {
-      font-size: 1.05rem;
-      color: var(--muted);
-      max-width: 540px;
-      line-height: 1.65;
-      margin-bottom: 36px;
+    section {
+      padding: 70px 0;
     }
 
-    .price-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--ink);
-      color: var(--white);
-      border-radius: 50px;
-      padding: 12px 28px;
-      font-family: 'Sora', sans-serif;
-      font-weight: 700;
-      font-size: 1.1rem;
-      margin-bottom: 48px;
-    }
-    .price-pill .strike {
-      font-size: 0.85rem;
-      text-decoration: line-through;
-      opacity: 0.45;
-    }
-    .price-pill .price {
-      color: var(--accent2);
-      font-size: 1.4rem;
-    }
-
-    /* ── TRUST STRIP ── */
-    .trust-strip {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px 28px;
-      padding: 0 5vw 52px;
-    }
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: var(--muted);
-    }
-    .trust-item svg { flex-shrink: 0; }
-
-    /* ── WHAT YOU GET ── */
-    .features {
-      background: var(--white);
-      padding: 56px 5vw;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .section-label {
-      text-align: center;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
     .section-title {
       text-align: center;
-      font-family: 'Sora', sans-serif;
-      font-size: clamp(1.4rem, 3vw, 2rem);
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 40px;
+      max-width: 760px;
+      margin: 0 auto 45px;
     }
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
-      max-width: 880px;
-      margin: 0 auto;
-    }
-    .feature-card {
-      background: var(--soft);
-      border-radius: var(--radius);
-      padding: 24px 22px;
-      border: 1px solid transparent;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .feature-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-3px);
-    }
-    .feature-icon {
-      font-size: 1.8rem;
+
+    .section-title h2 {
+      font-size: 36px;
+      color: #0b2c4d;
       margin-bottom: 12px;
     }
-    .feature-card h3 {
-      font-family: 'Sora', sans-serif;
-      font-size: 0.95rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .feature-card p {
-      font-size: 0.82rem;
-      color: var(--muted);
-      line-height: 1.6;
+
+    .section-title p {
+      color: #64748b;
+      font-size: 17px;
     }
 
-    /* ── FORM SECTION ── */
-    .form-section {
-      padding: 64px 5vw;
-      display: flex;
-      flex-direction: column;
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      border-top: 4px solid #f7941d;
+    }
+
+    .card h3 {
+      color: #0b2c4d;
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .about {
+      background: #fff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
       align-items: center;
     }
-    .form-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 44px 40px;
-      width: 100%;
-      max-width: 480px;
-      box-shadow: var(--shadow);
+
+    .about-box {
+      background: #f5f7fa;
+      padding: 30px;
+      border-left: 5px solid #f7941d;
+      border-radius: 10px;
     }
 
-    .form-card h2 {
-      font-family: 'Sora', sans-serif;
-      font-size: 1.5rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 6px;
-    }
-    .form-card .form-sub {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 28px;
-      line-height: 1.5;
-    }
-
-    .field {
+    .about h2 {
+      color: #0b2c4d;
+      font-size: 34px;
       margin-bottom: 18px;
     }
-    .field label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--ink);
-      margin-bottom: 6px;
-      letter-spacing: 0.1px;
-    }
-    .field input {
-      width: 100%;
-      padding: 13px 16px;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      font-family: 'Inter', sans-serif;
-      font-size: 0.95rem;
-      color: var(--ink);
-      background: var(--paper);
-      outline: none;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-    .field input:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(108,62,255,0.08);
-      background: var(--white);
-    }
-    .field input::placeholder { color: #A0A0B0; }
 
-    .field input.error { border-color: #E53E3E; }
-    .field-error {
-      font-size: 0.75rem;
-      color: #E53E3E;
-      margin-top: 4px;
-      display: none;
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 25px;
     }
 
-    .pay-btn {
-      width: 100%;
-      padding: 16px;
-      background: linear-gradient(135deg, var(--accent), #9B6FFF);
-      color: var(--white);
-      border: none;
-      border-radius: 12px;
-      font-family: 'Sora', sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      cursor: pointer;
-      margin-top: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      transition: opacity 0.2s, transform 0.15s;
-      letter-spacing: -0.2px;
-    }
-    .pay-btn:hover { opacity: 0.92; transform: translateY(-1px); }
-    .pay-btn:active { transform: scale(0.98); }
-    .pay-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-
-    .form-footer {
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 16px;
-      line-height: 1.6;
-    }
-    .form-footer span { color: var(--accent); font-weight: 600; }
-
-    /* ── PAYMENT STEPS ── */
-    .steps-hint {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0;
-      margin-bottom: 28px;
-    }
-    .step-dot {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 28px; height: 28px;
-      border-radius: 50%;
-      font-size: 0.72rem;
-      font-weight: 700;
-    }
-    .step-dot.done { background: var(--accent2); color: #fff; }
-    .step-dot.active { background: var(--accent); color: #fff; }
-    .step-dot.pending { background: var(--border); color: var(--muted); }
-    .step-line { width: 36px; height: 2px; background: var(--border); }
-    .step-line.done { background: var(--accent2); }
-
-    /* ── SUCCESS PAGE ── */
-    .success-page {
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      padding: 64px 5vw;
-      min-height: 80vh;
-    }
-    .success-page.active { display: flex; }
-
-    .checkmark {
-      width: 80px; height: 80px;
-      background: linear-gradient(135deg, var(--accent2), #00A87E);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.2rem;
-      margin-bottom: 24px;
-      animation: pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-    @keyframes pop {
-      from { transform: scale(0); opacity: 0; }
-      to   { transform: scale(1); opacity: 1; }
-    }
-
-    .success-page h2 {
-      font-family: 'Sora', sans-serif;
-      font-size: 1.9rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 10px;
-    }
-    .success-page p {
-      color: var(--muted);
-      font-size: 0.95rem;
-      max-width: 380px;
-      line-height: 1.65;
-      margin-bottom: 32px;
-    }
-
-    .whatsapp-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: #25D366;
+    .stat {
+      background: #0b2c4d;
       color: #fff;
-      text-decoration: none;
-      padding: 16px 36px;
-      border-radius: 14px;
-      font-family: 'Sora', sans-serif;
-      font-weight: 700;
-      font-size: 1.05rem;
-      transition: transform 0.15s, box-shadow 0.15s;
-      box-shadow: 0 6px 24px rgba(37,211,102,0.30);
-    }
-    .whatsapp-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 32px rgba(37,211,102,0.40);
-    }
-    .whatsapp-icon { width: 24px; height: 24px; }
-
-    .success-note {
-      margin-top: 20px;
-      font-size: 0.78rem;
-      color: var(--muted);
+      padding: 20px;
+      border-radius: 10px;
     }
 
-    /* ── FOOTER ── */
-    footer {
+    .stat strong {
+      display: block;
+      font-size: 26px;
+      color: #f7941d;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .step {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
       text-align: center;
-      padding: 28px 5vw;
-      font-size: 0.78rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
     }
 
-    /* ── SPINNER ── */
-    .spinner {
-      width: 18px; height: 18px;
-      border: 2px solid rgba(255,255,255,0.3);
-      border-top-color: #fff;
+    .step-number {
+      width: 46px;
+      height: 46px;
+      background: #f7941d;
+      color: #fff;
       border-radius: 50%;
-      animation: spin 0.7s linear infinite;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 15px;
+      font-weight: 900;
+    }
+
+    .pricing {
+      background: linear-gradient(135deg, #0b2c4d, #143f68);
+      color: #fff;
+    }
+
+    .pricing .section-title h2,
+    .pricing .section-title p {
+      color: #fff;
+    }
+
+    .pricing-card {
+      background: #fff;
+      color: #1f2933;
+      max-width: 520px;
+      margin: auto;
+      padding: 38px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    }
+
+    .pricing-card h3 {
+      color: #0b2c4d;
+      font-size: 26px;
+    }
+
+    .pricing-card .price {
+      font-size: 52px;
+    }
+
+    .faq {
+      background: #fff;
+    }
+
+    .faq-item {
+      max-width: 850px;
+      margin: 0 auto 15px;
+      background: #f5f7fa;
+      padding: 22px;
+      border-radius: 10px;
+    }
+
+    .faq-item h3 {
+      color: #0b2c4d;
+      margin-bottom: 8px;
+      font-size: 19px;
+    }
+
+    .final-cta {
+      background: #f7941d;
+      text-align: center;
+      color: #fff;
+      padding: 60px 20px;
+    }
+
+    .final-cta h2 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .final-cta p {
+      margin-bottom: 25px;
+      font-size: 18px;
+    }
+
+    .final-cta .primary-btn {
+      background: #0b2c4d;
+    }
+
+    footer {
+      background: #071d33;
+      color: #cbd5e1;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .sticky-mobile {
       display: none;
     }
-    @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* ── MOBILE ── */
-    @media (max-width: 520px) {
-      .form-card { padding: 32px 22px; }
-      h1 { font-size: 1.75rem; }
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards,
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top-bar {
+        display: none;
+      }
+
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        padding: 60px 0;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .cards,
+      .steps,
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title h2 {
+        font-size: 28px;
+      }
+
+      .sticky-mobile {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #f7941d;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        font-weight: 900;
+        z-index: 999;
+      }
+
+      body {
+        padding-bottom: 60px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="logo">🚀 YourBrand</div>
-  <div class="nav-badge">Sirf ₹49 mein</div>
-</nav>
+  <div class="top-bar">
+    <div class="container">
+      <div>Call: 0129-4103532 | 8469769160 | 8130286278</div>
+      <div>Email: infodesk@atozndt.com</div>
+    </div>
+  </div>
 
-<!-- MAIN CONTENT (shown before payment) -->
-<div id="mainContent">
+  <header>
+    <div class="container nav">
+      <div class="logo">A TO Z <span>NDT</span></div>
+      <a href="https://rzp.io/rzp/umUhcpYq" class="nav-btn">Pay & Join</a>
+    </div>
+  </header>
 
-  <!-- HERO -->
   <section class="hero">
-    <div class="hero-eyebrow"><span>⚡</span> Limited Seats — Abhi Join Karo</div>
-    <h1>India ka Sabse Active <em>WhatsApp Community</em> Join Karo</h1>
-    <p class="hero-sub">
-      Rozana tips, exclusive resources, aur ek supportive community —
-      sirf <strong>₹49</strong> mein lifetime access. Ek baar pay karo, hamesha ke liye andar.
-    </p>
-    <div class="price-pill">
-      <span class="strike">₹499</span>
-      <span class="price">₹49</span>
-      <span>Sirf Aaj Ke Liye</span>
-    </div>
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Premium NDT Career Guidance Community</span>
+        <h1>Start Your NDT Career With Practical Industry Guidance</h1>
+        <p>
+          Join A to Z NDT Career Community and get guidance related to NDT courses,
+          ASNT certification, QA/QC, inspection jobs, structural audit, and industrial testing career paths.
+        </p>
 
-    <!-- Trust Strip -->
-    <div class="trust-strip">
-      <div class="trust-item">
-        <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
-          <circle cx="7.5" cy="7.5" r="7.5" fill="#6C3EFF" opacity=".15"/>
-          <path d="M4 7.5l2.5 2.5 4.5-4.5" stroke="#6C3EFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        5,000+ Members
+        <div class="cta-row">
+          <a href="https://rzp.io/rzp/umUhcpYq" class="primary-btn">Pay ₹499 & Join Community</a>
+          <a href="#benefits" class="secondary-btn">See Benefits</a>
+        </div>
       </div>
-      <div class="trust-item">
-        <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
-          <circle cx="7.5" cy="7.5" r="7.5" fill="#6C3EFF" opacity=".15"/>
-          <path d="M4 7.5l2.5 2.5 4.5-4.5" stroke="#6C3EFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Secure Razorpay Payment
-      </div>
-      <div class="trust-item">
-        <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
-          <circle cx="7.5" cy="7.5" r="7.5" fill="#6C3EFF" opacity=".15"/>
-          <path d="M4 7.5l2.5 2.5 4.5-4.5" stroke="#6C3EFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Turant Access Milega
-      </div>
-      <div class="trust-item">
-        <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
-          <circle cx="7.5" cy="7.5" r="7.5" fill="#6C3EFF" opacity=".15"/>
-          <path d="M4 7.5l2.5 2.5 4.5-4.5" stroke="#6C3EFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        No Hidden Charges
+
+      <div class="hero-card">
+        <h3>Community Access</h3>
+        <p>For students, freshers, diploma holders, engineers, and working professionals.</p>
+        <div class="price">₹499</div>
+        <ul>
+          <li>NDT career guidance</li>
+          <li>ASNT Level I & II course support</li>
+          <li>QA/QC and inspection career tips</li>
+          <li>Industrial testing updates</li>
+          <li>WhatsApp doubt support</li>
+        </ul>
+        <a href="https://rzp.io/rzp/umUhcpYq" class="primary-btn" style="width:100%; text-align:center;">
+          Pay & Join Now
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- FEATURES -->
-  <section class="features">
-    <div class="section-label">Aapko Kya Milega</div>
-    <div class="section-title">Sirf Ek Baar ₹49 Mein</div>
-    <div class="features-grid">
-      <div class="feature-card">
-        <div class="feature-icon">📚</div>
-        <h3>Daily Resources</h3>
-        <p>Har roz curated links, PDFs, aur guides directly community mein.</p>
+  <section id="benefits">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Join This Community?</h2>
+        <p>
+          NDT is a career-focused technical field used across construction, oil & gas,
+          manufacturing, railways, power plants, automobiles, and infrastructure industries.
+        </p>
       </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎯</div>
-        <h3>Expert Q&amp;A</h3>
-        <p>Apne sawaal poochho aur experienced members se seedha jawab pao.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🤝</div>
-        <h3>Networking</h3>
-        <p>5,000+ like-minded logon se connect karo aur apna network banao.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔒</div>
-        <h3>Lifetime Access</h3>
-        <p>Ek baar join karo — koi monthly fee nahi, koi renewal nahi.</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Career Direction</h3>
+          <p>Understand which NDT course, certification, and skill path is suitable for your background.</p>
+        </div>
+
+        <div class="card">
+          <h3>Practical Guidance</h3>
+          <p>Get industry-oriented guidance from professionals connected with real testing and inspection work.</p>
+        </div>
+
+        <div class="card">
+          <h3>Course Support</h3>
+          <p>Receive updates and guidance about ASNT courses, QA/QC training, and technical inspection learning.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- SIGNUP FORM -->
-  <section class="form-section">
-    <div class="form-card">
-      <div class="steps-hint">
-        <div class="step-dot done">1</div>
-        <div class="step-line done"></div>
-        <div class="step-dot active">2</div>
-        <div class="step-line"></div>
-        <div class="step-dot pending">3</div>
-      </div>
-      <h2>Abhi Register Karo</h2>
-      <p class="form-sub">Apni details bharo — payment ke baad turant WhatsApp link milega.</p>
+  <section class="about">
+    <div class="container about-grid">
+      <div>
+        <h2>About A to Z NDT</h2>
+        <p>
+          A TO Z NDT SOLUTIONS PVT LTD is an ISO 17025:2017 approved company by NABL.
+          The company started its services in 2010 and works in Technical Testing and Analysis,
+          mainly Non-Destructive Testing, Structural Stability Testing, Load Testing,
+          Building Material Testing, In-service Inspection, Residual Life Assessment,
+          and NDT Training & Certification as per ASNT.
+        </p>
 
-      <div class="field">
-        <label for="name">Poora Naam</label>
-        <input type="text" id="name" placeholder="Jaise: Rahul Sharma" autocomplete="name"/>
-        <div class="field-error" id="nameErr">Naam daalna zaroori hai.</div>
-      </div>
-
-      <div class="field">
-        <label for="email">Email Address</label>
-        <input type="email" id="email" placeholder="aap@example.com" autocomplete="email"/>
-        <div class="field-error" id="emailErr">Sahi email daalo.</div>
-      </div>
-
-      <div class="field">
-        <label for="phone">WhatsApp Number</label>
-        <input type="tel" id="phone" placeholder="10 digit mobile number" maxlength="10" autocomplete="tel"/>
-        <div class="field-error" id="phoneErr">10 digit ka valid number daalo.</div>
+        <div class="stats">
+          <div class="stat">
+            <strong>2010</strong>
+            Services Started
+          </div>
+          <div class="stat">
+            <strong>NABL</strong>
+            Approved Company
+          </div>
+        </div>
       </div>
 
-      <button class="pay-btn" id="payBtn" onclick="startPayment()">
-        <span id="btnText">🔒 Continue &amp; Pay ₹49</span>
-        <div class="spinner" id="btnSpinner"></div>
-      </button>
-
-      <div class="form-footer">
-        <span>100% Secure</span> · Razorpay Powered · UPI / Cards / NetBanking Accept
+      <div class="about-box">
+        <h3>Best For</h3>
+        <p>
+          12th pass students, ITI students, diploma mechanical/civil students,
+          B.Tech mechanical/civil students, freshers, technicians, and working professionals
+          who want to explore NDT, QA/QC, inspection, structural audit, and industrial testing careers.
+        </p>
       </div>
     </div>
   </section>
 
-</div><!-- end mainContent -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>What You Will Get Inside</h2>
+        <p>Clear, simple, and practical support to understand the NDT career path.</p>
+      </div>
 
-<!-- SUCCESS PAGE -->
-<div class="success-page" id="successPage">
-  <div class="checkmark">✓</div>
-  <h2>Payment Ho Gaya! 🎉</h2>
-  <p id="successMsg">
-    Badhai ho! Ab neeche button click karke WhatsApp Community join karo.
-    Link sirf aapke liye hai — share mat karna.
-  </p>
-  <a href="#" class="whatsapp-btn" id="waLink" target="_blank" rel="noopener">
-    <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M16 2C8.268 2 2 8.268 2 16c0 2.444.654 4.73 1.794 6.706L2 30l7.5-1.96A13.932 13.932 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2z" fill="#fff"/>
-      <path d="M16 4.5c-6.352 0-11.5 5.148-11.5 11.5 0 2.12.573 4.108 1.573 5.82l.248.415-1.055 3.856 3.972-1.04.402.237A11.454 11.454 0 0016 27.5c6.352 0 11.5-5.148 11.5-11.5S22.352 4.5 16 4.5zm5.646 15.646c-.24.672-1.405 1.285-1.923 1.358-.492.07-1.112.1-1.793-.112-.413-.13-.943-.302-1.617-.592-2.842-1.226-4.694-4.09-4.836-4.28-.14-.188-1.142-1.52-1.142-2.9 0-1.38.724-2.06 1.01-2.343.285-.283.622-.354.83-.354.207 0 .414.002.595.01.19.009.446-.072.698.533.26.623.882 2.13.96 2.286.077.156.128.338.026.544-.103.207-.155.335-.31.517-.155.183-.326.408-.465.548-.155.155-.317.322-.136.632.181.31.806 1.328 1.73 2.151 1.188 1.058 2.19 1.386 2.5 1.542.31.155.49.13.67-.077.182-.207.773-.905 .981-1.214.207-.31.414-.258.7-.155.285.104 1.812.855 2.122 1.01.31.155.517.232.594.362.078.13.078.75-.162 1.437z" fill="#25D366"/>
-    </svg>
-    WhatsApp Community Join Karo
+      <div class="cards">
+        <div class="card">
+          <h3>NDT Course Guidance</h3>
+          <p>Understand Visual Testing, LPT, MPT, UT, RT, Eddy Current Testing, and other NDT methods.</p>
+        </div>
+
+        <div class="card">
+          <h3>Certification Guidance</h3>
+          <p>Learn how ASNT Level I & II certification can help you move towards inspection-based roles.</p>
+        </div>
+
+        <div class="card">
+          <h3>Industry Updates</h3>
+          <p>Get updates related to training batches, industry requirements, and technical career opportunities.</p>
+        </div>
+
+        <div class="card">
+          <h3>QA/QC Knowledge</h3>
+          <p>Understand basic QA/QC, welding inspection, material testing, and industrial quality concepts.</p>
+        </div>
+
+        <div class="card">
+          <h3>Career Clarity</h3>
+          <p>Know which path fits your qualification: mechanical, civil, ITI, diploma, or engineering.</p>
+        </div>
+
+        <div class="card">
+          <h3>WhatsApp Support</h3>
+          <p>Stay connected through a focused WhatsApp community for guidance and important updates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>How It Works</h2>
+        <p>Simple payment-to-community joining process.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Click Join</h3>
+          <p>Click on the payment button.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Make Payment</h3>
+          <p>Complete secure payment online.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Get Access</h3>
+          <p>After payment, open the joining page.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Join WhatsApp</h3>
+          <p>Join the premium community.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <div class="container">
+      <div class="section-title">
+        <h2>Community Access Fee</h2>
+        <p>One simple payment to access NDT career guidance through WhatsApp community.</p>
+      </div>
+
+      <div class="pricing-card">
+        <h3>Premium WhatsApp Community</h3>
+        <div class="price">₹499</div>
+        <p>NDT career guidance, course updates, ASNT support, QA/QC insights, and industry information.</p>
+        <br>
+        <a href="https://rzp.io/rzp/umUhcpYq" class="primary-btn">Pay ₹100 & Join Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is this community only for students?</h3>
+        <p>No. Students, freshers, technicians, diploma holders, engineers, and working professionals can join.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Will I get NDT course guidance?</h3>
+        <p>Yes. You will get guidance about NDT courses, ASNT certification, QA/QC, and inspection career paths.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Will I get job updates?</h3>
+        <p>You may receive career-related and industry updates. Joining the community does not guarantee a job.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What happens after payment?</h3>
+        <p>After successful payment, you will be redirected to a page where you can join the WhatsApp community.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is the fee refundable?</h3>
+        <p>Community access fees are non-refundable once access is provided.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <h2>Start Your NDT Career Journey Today</h2>
+    <p>Get practical guidance from an industry-experienced NDT company.</p>
+    <a href="https://rzp.io/rzp/umUhcpYq" class="primary-btn">Pay ₹100 & Join WhatsApp Community</a>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>A TO Z NDT SOLUTIONS PVT LTD</p>
+      <p>Plot No. 16, 1st Floor, Maharshi Dayanand Marg, Sec-88, Faridabad, Haryana - 121002</p>
+      <p>Contact: 0129-4103532 | 8469769160 | 8130286278</p>
+    </div>
+  </footer>
+
+  <a href="https://rzp.io/rzp/umUhcpYq" class="sticky-mobile">
+    Pay ₹100 & Join Community
   </a>
-  <p class="success-note">
-    Agar link kaam na kare to <a href="mailto:support@yourbrand.com" style="color:var(--accent)">support@yourbrand.com</a> par mail karo.
-  </p>
-</div>
 
-<!-- FOOTER -->
-<footer>
-  © 2024 YourBrand · <a href="#" style="color:inherit">Privacy Policy</a> · <a href="#" style="color:inherit">Terms</a>
-</footer>
-
-<script>
-  // ─────────────────────────────────────────────────────
-  //  CONFIG — Yahan apni details daalo
-  // ─────────────────────────────────────────────────────
-  const CONFIG = {
-    razorpayKeyId: "rzp_test_XXXXXXXXXXXXXXXX",  // ← Apni Razorpay KEY_ID
-    amount: 4900,                                  // ₹49 = 4900 paise
-    currency: "INR",
-    companyName: "YourBrand",
-    description: "WhatsApp Community Lifetime Access",
-    logoUrl: "",                                   // Optional: your logo URL
-    whatsappLink: "https://chat.whatsapp.com/YOUR_INVITE_LINK_HERE", // ← Apna invite link
-    themeColor: "#6C3EFF"
-  };
-
-  // ─────────────────────────────────────────────────────
-  //  VALIDATION
-  // ─────────────────────────────────────────────────────
-  function validate() {
-    let ok = true;
-    const name  = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-
-    const showErr = (id, inputId, show) => {
-      document.getElementById(id).style.display = show ? "block" : "none";
-      document.getElementById(inputId).classList.toggle("error", show);
-    };
-
-    if (!name) { showErr("nameErr","name",true); ok=false; } else showErr("nameErr","name",false);
-    if (!/^\S+@\S+\.\S+$/.test(email)) { showErr("emailErr","email",true); ok=false; } else showErr("emailErr","email",false);
-    if (!/^\d{10}$/.test(phone)) { showErr("phoneErr","phone",true); ok=false; } else showErr("phoneErr","phone",false);
-
-    return ok;
-  }
-
-  // ─────────────────────────────────────────────────────
-  //  PAYMENT FLOW
-  // ─────────────────────────────────────────────────────
-  function startPayment() {
-    if (!validate()) return;
-
-    const name  = document.getElementById("name").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-
-    setLoading(true);
-
-    // ── DEMO MODE (backend nahi hai to ye use karo test ke liye) ──
-    // Production mein ye part hatao aur neeche wala backend call uncomment karo
-    simulateOrderAndPay(name, email, phone);
-
-    // ── PRODUCTION: Apne backend se order ID lo ──
-    // fetch("/api/create-order", {
-    //   method: "POST",
-    //   headers: { "Content-Type": "application/json" },
-    //   body: JSON.stringify({ name, email, phone, amount: CONFIG.amount })
-    // })
-    // .then(r => r.json())
-    // .then(data => openRazorpay(data.orderId, name, email, phone))
-    // .catch(() => { alert("Server error. Dobara try karo."); setLoading(false); });
-  }
-
-  function simulateOrderAndPay(name, email, phone) {
-    // Demo: fake order ID se Razorpay open karo
-    // Real production mein backend se orderId aayega
-    setTimeout(() => openRazorpay("order_DEMO123456", name, email, phone), 500);
-  }
-
-  function openRazorpay(orderId, name, email, phone) {
-    setLoading(false);
-    const options = {
-      key: CONFIG.razorpayKeyId,
-      amount: CONFIG.amount,
-      currency: CONFIG.currency,
-      name: CONFIG.companyName,
-      description: CONFIG.description,
-      image: CONFIG.logoUrl,
-      order_id: orderId,
-      prefill: { name, email, contact: "+91" + phone },
-      theme: { color: CONFIG.themeColor },
-      handler: function(response) {
-        onPaymentSuccess(response, name, email, phone);
-      },
-      modal: {
-        ondismiss: function() { setLoading(false); }
-      }
-    };
-    const rzp = new Razorpay(options);
-    rzp.on("payment.failed", function(resp) {
-      alert("Payment fail ho gaya: " + resp.error.description);
-      setLoading(false);
-    });
-    rzp.open();
-  }
-
-  function onPaymentSuccess(response, name, email, phone) {
-    // ── PRODUCTION: Backend ko verify karne bhejo ──
-    // fetch("/api/verify-payment", {
-    //   method: "POST",
-    //   headers: { "Content-Type": "application/json" },
-    //   body: JSON.stringify({
-    //     razorpay_order_id:   response.razorpay_order_id,
-    //     razorpay_payment_id: response.razorpay_payment_id,
-    //     razorpay_signature:  response.razorpay_signature,
-    //     name, email, phone
-    //   })
-    // })
-    // .then(r => r.json())
-    // .then(data => { if (data.success) showSuccess(name); else alert("Verification fail"); })
-    // .catch(() => alert("Verification error"));
-
-    // Demo mode — seedha success dikha do
-    showSuccess(name);
-  }
-
-  // ─────────────────────────────────────────────────────
-  //  SHOW SUCCESS
-  // ─────────────────────────────────────────────────────
-  function showSuccess(name) {
-    document.getElementById("mainContent").style.display = "none";
-    const sp = document.getElementById("successPage");
-    sp.classList.add("active");
-    document.getElementById("successMsg").textContent =
-      `Badhai ho ${name}! Ab neeche button dabao aur seedha WhatsApp Community mein aa jao. ✨`;
-    document.getElementById("waLink").href = CONFIG.whatsappLink;
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  // ─────────────────────────────────────────────────────
-  //  UI HELPERS
-  // ─────────────────────────────────────────────────────
-  function setLoading(on) {
-    document.getElementById("payBtn").disabled = on;
-    document.getElementById("btnText").style.display = on ? "none" : "inline";
-    document.getElementById("btnSpinner").style.display = on ? "block" : "none";
-  }
-
-  // Phone: sirf numbers allow karo
-  document.getElementById("phone").addEventListener("input", function() {
-    this.value = this.value.replace(/\D/g, "").slice(0, 10);
-  });
-</script>
 </body>
 </html>
+
